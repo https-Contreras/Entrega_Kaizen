@@ -2,19 +2,13 @@ const root = document.documentElement;
 const toggleBtn = document.getElementById("theme-toggle");
 const printBtn = document.getElementById("print-btn");
 
-const stored = localStorage.getItem("theme");
-if (stored) {
-  root.setAttribute("data-theme", stored);
-  toggleBtn.textContent = stored === "dark" ? "☀️" : "🌙";
-}
+root.setAttribute("data-theme", "light");
 
 toggleBtn.addEventListener("click", () => {
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  const current = root.getAttribute("data-theme") || (prefersDark ? "dark" : "light");
+  const current = root.getAttribute("data-theme");
   const next = current === "dark" ? "light" : "dark";
 
   root.setAttribute("data-theme", next);
-  localStorage.setItem("theme", next);
   toggleBtn.textContent = next === "dark" ? "☀️" : "🌙";
 });
 

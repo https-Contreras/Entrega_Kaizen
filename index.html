@@ -3,109 +3,332 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jael Contreras — CV</title>
+  <meta name="description" content="Jael Dantez Contreras Estrada — Computer Systems Engineering student. Software development, systems administration and process automation.">
+  <meta name="color-scheme" content="light">
+  <title>CV-Jael Contreras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
 </head>
 <body>
 
-  <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  <!-- Progress bar for scroll position -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-  <div class="page">
+  <!-- ───────────────────────── NAV ───────────────────────── -->
+  <header class="nav">
+    <a class="nav-brand" href="#top">
+      <span class="nav-mark">JC</span>
+      <span class="nav-name">Jael Contreras</span>
+    </a>
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      <div class="profile">
-        <h1>Jael Dantez Contreras Estrada</h1>
-        <p class="title">Systems Engineering</p>
-      </div>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#languages">Languages</a>
+      <a href="#projects">Projects</a>
+    </nav>
 
-      <div class="side-section">
-        <h2>Contact</h2>
-        <ul class="contact">
-          <li><a href="mailto:contrerasjael061@gmail.com">contrerasjael061@gmail.com</a></li>
-          <li>+52 4491257116</li>
-          <li>Ags, México</li>
-          <li><a href="https://www.linkedin.com/in/jael-contreras-estrada-351111316/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/https-Contreras" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </div>
+    <div class="nav-actions">
+      <a id="print-btn" href="assets/CV_JC_WEB.pdf" download="Jael-Contreras-CV.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg>
+        <span>Download CV</span>
+      </a>
+    </div>
+  </header>
 
-      <div class="side-section">
-        <h2>Skills</h2>
-        <div class="tags">
-          <span class="tag">[Skill]</span>
-          <span class="tag">[Skill]</span>
-          <span class="tag">[Skill]</span>
-          <span class="tag">[Skill]</span>
-          <span class="tag">[Skill]</span>
-          <span class="tag">[Skill]</span>
-        </div>
-      </div>
+  <!-- ───────────────────────── HERO ───────────────────────── -->
+  <section class="hero" id="top">
+    <p class="hero-eyebrow">Computer Systems Engineering</p>
+    <h1 class="hero-name">Jael Dantez<br>Contreras Estrada</h1>
 
-      <div class="side-section">
-        <h2>Languages</h2>
-        <div class="tags">
-          <span class="tag">[Language] — [Level]</span>
-          <span class="tag">[Language] — [Level]</span>
-        </div>
-      </div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="assets/CV_JC_WEB.pdf" download="Jael-Contreras-CV.pdf" id="hero-download">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg>
+        Download CV
+      </a>
+      <a class="btn btn-secondary" href="mailto:contrerasjael061@gmail.com">
+        <img src="assets/email-icon.webp" alt="">
+        Email me
+      </a>
+    </div>
 
-      <button id="print-btn">Download as PDF</button>
-    </aside>
+    <ul class="hero-contact">
+      <li>
+        <img class="ico" src="assets/email-icon.webp" alt="">
+        <a href="mailto:contrerasjael061@gmail.com">contrerasjael061@gmail.com</a>
+      </li>
+      <li>
+        <img class="ico" src="assets/phone-icon.webp" alt="">
+        <a href="tel:+524491257116">+52 449 125 7116</a>
+      </li>
+      <li>
+        <img class="ico" src="assets/location-icon.webp" alt="">
+        <span>Aguascalientes, México</span>
+      </li>
+      <li>
+        <img class="ico" src="assets/linkedin.webp" alt="">
+        <a href="https://www.linkedin.com/in/jael-contreras-estrada-351111316/" target="_blank" rel="noopener">LinkedIn</a>
+      </li>
+      <li>
+        <img class="ico" src="assets/github-icon.webp" alt="">
+        <a href="https://github.com/https-Contreras" target="_blank" rel="noopener">GitHub</a>
+      </li>
+    </ul>
+  </section>
 
-    <!-- MAIN CONTENT -->
-    <main class="main">
+  <!-- ───────────────────────── MAIN ───────────────────────── -->
+  <main class="main">
 
-      <section class="section">
-        <h2>About</h2>
-        <p class="summary">
-              I am a Computer Systems Engineering student with a strong interest in software development, systems administration, and process automation. I enjoy solving practical problems through programming and continuously seek to expand my knowledge of new technologies.
-        </p>
-      </section>
+    <section class="section reveal" id="about">
+      <h2 data-index="01">About</h2>
+      <p class="summary">
+        I am a <strong>Computer Systems Engineering</strong> student with a strong interest in software
+          development, systems administration, and process automation. I enjoy solving practical problems
+          through programming and continuously seek to expand my knowledge
+      </p>
+    </section>
 
-      <section class="section">
-        <h2>Experience</h2>
+    <section class="section reveal" id="experience">
+      <h2 data-index="02">Experience</h2>
 
-        <div class="entry">
+      <div class="timeline">
+        <article class="entry">
           <div class="entry-header">
-            <h3>Internship</h3>
+            <h3>Infrastructure Automation Intern</h3>
             <span class="entry-date">May 2026 — Present</span>
           </div>
-          <p class="entry-subtitle">Donaldson · Aguascalientes, México]</p>
-          <ul class="entry-details">
-            <li>[Key responsibility or achievement]</li>
-            <li>[Key responsibility or achievement]</li>
-            <li>[Key responsibility or achievement]</li>
-          </ul>
-        </div>
-      </section>
+          <p class="entry-subtitle">Donaldson · Aguascalientes, México</p>
+          <p class="entry-lead">
+            Build and maintain automation for the company's enterprise virtualization and infrastructure environment using
+            Ansible Automation Platform, replacing manual, repetitive infrastructure tasks with reliable,
+            repeatable processes across VMware, Windows Server, and Active Directory. Key automations
+            delivered:
+          </p>
 
-      <section class="section">
-        <h2>Education</h2>
+          <div class="project-grid">
+            <article class="card">
+              <h3>VM Deployment</h3>
+              <p class="card-text">
+                Partnered with an external vendor to automate end-to-end deployment of Windows Server
+                virtual machines, cutting delivery time and ensuring every new server was configured
+                consistently and ready to use.
+              </p>
+              <div class="tags">
+                <span class="tag">Ansible</span>
+                <span class="tag">VMware</span>
+                <span class="tag">Active Directory</span>
+              </div>
+            </article>
 
-        <div class="entry">
+            <article class="card">
+              <h3>ESXi Patching Automation</h3>
+              <p class="card-text">
+                Automated patching of virtualization hosts, replacing a slow, error-prone manual task with
+                a reliable process that saved engineering time and reduced the risk of an unstandardized
+                environment.
+              </p>
+              <div class="tags">
+                <span class="tag">Ansible</span>
+                <span class="tag">VMware</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>VM Snapshot Reporting</h3>
+              <p class="card-text">
+                Automated snapshot visibility across all environments, surfacing forgotten snapshots that
+                freed 10 TB of storage and saved the company about $20,000 USD.
+              </p>
+              <div class="tags">
+                <span class="tag">Ansible</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>ESXi TPM Recovery Key Collection</h3>
+              <p class="card-text">
+                Automated collection of encryption recovery keys across over 170 hosts, closing a security
+                and compliance gap by keeping critical keys documented and always available.
+              </p>
+              <div class="tags">
+                <span class="tag">Ansible</span>
+                <span class="tag">PowerShell</span>
+              </div>
+            </article>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="education">
+      <h2 data-index="03">Education</h2>
+
+      <div class="timeline">
+        <article class="entry">
           <div class="entry-header">
             <h3>Computer Systems Engineering</h3>
-            <span class="entry-date">2023 - on going</span>
+            <span class="entry-date">2023 — Ongoing</span>
           </div>
-          <p class="entry-subtitle">Universidad Autonoma de Aguascalientes</p>
-        </div>
-      </section>
+          <p class="entry-subtitle">Universidad Autónoma de Aguascalientes</p>
+        </article>
+      </div>
+    </section>
 
-      <section class="section">
-        <h2>Projects</h2>
+    <section class="section reveal" id="skills">
+      <h2 data-index="04">Skills</h2>
 
-        <div class="entry">
-          <div class="entry-header">
-            <h3>[Project Name]</h3>
-            <span class="entry-date">[Year]</span>
+      <div class="tags">
+        <span class="tag">Team work</span>
+        <span class="tag">Critical Thinking</span>
+        <span class="tag">Problem solving</span>
+        <span class="tag">Communication</span>
+        <span class="tag">Time management</span>
+        <span class="tag">Resilience</span>
+        <span class="tag">Adaptability</span>
+      </div>
+    </section>
+
+    <section class="section reveal" id="technologies">
+      <h2 data-index="05">Technologies</h2>
+
+      <div class="tech-groups">
+        <div class="tech-group">
+          <p class="tech-group-label">Automation</p>
+          <div class="tags">
+            <span class="tag">Ansible</span>
           </div>
-          <p class="entry-details">[Short description of the project, your role, and the outcome. <a href="#" target="_blank" rel="noopener">Link</a>]</p>
         </div>
-      </section>
 
-    </main>
-  </div>
+        <div class="tech-group">
+          <p class="tech-group-label">Virtualization</p>
+          <div class="tags">
+            <span class="tag">VMware (vCenter / ESXi)</span>
+            <span class="tag">Docker</span>
+            <span class="tag">VirtualBox</span>
+          </div>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group-label">Systems &amp; Infrastructure</p>
+          <div class="tags">
+            <span class="tag">Windows Server</span>
+            <span class="tag">Active Directory</span>
+            <span class="tag">Linux</span>
+            <span class="tag">SolarWinds</span>
+          </div>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group-label">Programming &amp; Scripting</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Shell</span>
+            <span class="tag">C++</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group-label">Databases &amp; Web</p>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group-label">Tools &amp; Networking</p>
+          <div class="tags">
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Samba/SMB</span>
+            <span class="tag">WireGuard VPN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="languages">
+      <h2 data-index="06">Languages</h2>
+
+      <div class="tags tags-lang">
+        <span class="tag">Spanish <em>Native</em></span>
+        <span class="tag">English <em>B2</em></span>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <h2 data-index="07">Projects</h2>
+
+      <div class="project-grid">
+        <article class="card">
+          <h3>Home Lab</h3>
+          <p class="card-text">
+            Repurposed an old PC into a Fedora home server: configured Samba (SMB) file sharing with a
+            static LAN IP and password-protected user directories, creating a centralized 1 TB NAS.
+            Deployed a WireGuard VPN with router port forwarding for secure remote access from anywhere.
+          </p>
+          <div class="tags">
+            <span class="tag">Linux</span>
+            <span class="tag">Samba</span>
+            <span class="tag">WireGuard</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Inventory Management System</h3>
+          <p class="card-text">
+            Desktop application built with Python and PyQt5 to manage product inventory. Supports full
+            CRUD operations, stock control with automatic low-stock notifications, search and filtering,
+            input validation, and automatic data export. Includes scheduled background tasks that keep
+            inventory data up to date.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">PyQt5</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ───────────────────────── CONTACT CTA ───────────────────────── -->
+  <section class="cta-band">
+    <p class="cta-eyebrow">08 — Contact</p>
+    <h2 class="cta-heading">Let's connect</h2>
+    <a class="btn btn-primary" href="mailto:contrerasjael061@gmail.com">
+      <img src="assets/email-icon.webp" alt="">
+      contrerasjael061@gmail.com
+    </a>
+    <div class="cta-social">
+      <a href="https://www.linkedin.com/in/jael-contreras-estrada-351111316/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <img src="assets/linkedin.webp" alt="">
+      </a>
+      <a href="https://github.com/https-Contreras" target="_blank" rel="noopener" aria-label="GitHub">
+        <img src="assets/github-icon.webp" alt="">
+      </a>
+      <a href="tel:+524491257116" aria-label="Phone">
+        <img src="assets/phone-icon.webp" alt="">
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Jael Contreras</span>
+    <span class="dot" aria-hidden="true"></span>
+    <span>Aguascalientes, México</span>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="script.js"></script>

@@ -1,50 +1,94 @@
 const root = document.documentElement;
-const toggleBtn = document.getElementById("theme-toggle");
 const printBtn = document.getElementById("print-btn");
+const heroDownloadBtn = document.getElementById("hero-download");
 
-root.setAttribute("data-theme", "light");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-toggleBtn.addEventListener("click", () => {
-  const current = root.getAttribute("data-theme");
-  const next = current === "dark" ? "light" : "dark";
+/* ---------- Reveal sections as they scroll into view ---------- */
 
-  root.setAttribute("data-theme", next);
-  toggleBtn.textContent = next === "dark" ? "☀️" : "🌙";
-});
+const revealables = document.querySelectorAll(".reveal");
+
+if (reduceMotion || !("IntersectionObserver" in window)) {
+  revealables.forEach((el) => el.classList.add("is-visible"));
+} else {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+  );
+
+  revealables.forEach((el) => observer.observe(el));
+}
+
+/* ---------- Scroll progress bar ---------- */
+
+const progressBar = document.querySelector(".scroll-progress span");
+
+function updateProgress() {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  progressBar.style.width = `${Math.min(pct, 100)}%`;
+}
+
+let progressQueued = false;
+window.addEventListener(
+  "scroll",
+  () => {
+    if (progressQueued) return;
+    progressQueued = true;
+    requestAnimationFrame(() => {
+      updateProgress();
+      progressQueued = false;
+    });
+  },
+  { passive: true }
+);
+window.addEventListener("resize", updateProgress, { passive: true });
+updateProgress();
+
+/* ---------- Cursor-tracked glow on project cards ---------- */
+
+if (!reduceMotion && window.matchMedia("(hover: hover)").matches) {
+  document.querySelectorAll(".card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+      card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+    });
+  });
+}
+
+/* ---------- Download CV ---------- */
 
 function swalTheme() {
   const styles = getComputedStyle(root);
+  const read = (name) => styles.getPropertyValue(name).trim();
+
   return {
-    background: styles.getPropertyValue("--surface").trim(),
-    color: styles.getPropertyValue("--text").trim(),
-    confirmButtonColor: styles.getPropertyValue("--accent").trim(),
+    background: read("--surface"),
+    color: read("--text"),
+    confirmButtonColor: read("--accent"),
   };
 }
 
-printBtn.addEventListener("click", () => {
+function notifyDownload() {
   Swal.fire({
     ...swalTheme(),
-    title: "Save your CV as PDF",
-    html: "In the dialog that opens, set <b>Destination</b> to <b>Save as PDF</b>, then click <b>Save</b>.",
-    icon: "info",
-    confirmButtonText: "Continue",
-    showCancelButton: true,
-    cancelButtonText: "Cancel",
-    reverseButtons: true,
-  }).then((result) => {
-    if (result.isConfirmed) {
-      window.print();
-    }
-  });
-});
-
-window.addEventListener("afterprint", () => {
-  Swal.fire({
-    ...swalTheme(),
-    title: "Done!",
-    text: "Your CV has been saved.",
+    toast: true,
+    position: "bottom-end",
     icon: "success",
-    timer: 2000,
+    title: "Downloading your CV…",
     showConfirmButton: false,
+    timer: 2200,
+    timerProgressBar: true,
   });
+}
+
+[printBtn, heroDownloadBtn].forEach((btn) => {
+  if (btn) btn.addEventListener("click", notifyDownload);
 });

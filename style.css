@@ -1,7 +1,3 @@
-/* ============================================================
-   Jael Contreras — CV (website redesign)
-   Design tokens
-   ============================================================ */
 
 :root {
   /* Brand */
@@ -527,7 +523,7 @@ a { color: inherit; }
 
 .entry-subtitle {
   margin: .3rem 0 .75rem;
-  font-size: .92rem;
+  font-size: .98rem;
   font-weight: 500;
   color: var(--accent);
 }

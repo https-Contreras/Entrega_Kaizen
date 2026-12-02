@@ -20,8 +20,8 @@ const CONFIG = {
   },
   // Cuentas de prueba para la evaluación (null = todavía no se publican).
   cuentas: {
-    usuario: { correo: null, contrasena: null },
-    admin: { correo: null, contrasena: null },
+    usuario: { correo: "evaluador@kaizen.test", contrasena: "Kaizen-Evaluacion-LfXdgt" },
+    admin: { correo: "evaluador.admin@kaizen.test", contrasena: "Kaizen-Evaluacion-LfXdgt" },
   },
   capturas: {
     escritorio: [

@@ -1,339 +1,336 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es-MX">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Jael Dantez Contreras Estrada — Computer Systems Engineering student. Software development, systems administration and process automation.">
-  <meta name="color-scheme" content="light">
-  <title>CV-Jael Contreras</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaizen · Un pequeño paso cada día</title>
+  <meta name="description" content="Kaizen: app multiplataforma para formar hábitos con base en evidencia científica. Proyecto Integrador UAA 2026.">
+  <link rel="icon" type="image/png" href="assets/logo_kaizen.png">
   <link rel="stylesheet" href="style.css">
-
-  <script>
-    document.documentElement.classList.add("js");
-  </script>
+  <script src="script.js" defer></script>
 </head>
 <body>
 
-  <!-- Progress bar for scroll position -->
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-  <!-- ───────────────────────── NAV ───────────────────────── -->
-  <header class="nav">
-    <a class="nav-brand" href="#top">
-      <span class="nav-mark">JC</span>
-      <span class="nav-name">Jael Contreras</span>
-    </a>
-
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#technologies">Technologies</a>
-      <a href="#languages">Languages</a>
-      <a href="#projects">Projects</a>
+<header class="nav" id="arriba">
+  <div class="contenedor nav__fila">
+    <a class="marca" href="#arriba"><img src="assets/logo_kaizen.png" alt="" width="36" height="36"><span>Kaizen</span></a>
+    <button class="nav__menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="enlaces">☰</button>
+    <nav id="enlaces" class="nav__enlaces">
+      <a href="#proyecto">Proyecto</a>
+      <a href="#entregables">Entregables</a>
+      <a href="#evaluacion">Cuenta de prueba</a>
+      <a href="#como-usarla">Cómo usarla</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a class="boton boton--chico" data-enlace="web" href="#">Abrir app web</a>
     </nav>
+  </div>
+</header>
 
-    <div class="nav-actions">
-      <a id="print-btn" href="assets/CV_JC_WEB.pdf" download="Jael-Contreras-CV.pdf">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg>
-        <span>Download CV</span>
-      </a>
-    </div>
-  </header>
-
-  <!-- ───────────────────────── HERO ───────────────────────── -->
-  <section class="hero" id="top">
-    <p class="hero-eyebrow">Computer Systems Engineering</p>
-    <h1 class="hero-name">Jael Dantez<br>Contreras Estrada</h1>
-
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="assets/CV_JC_WEB.pdf" download="Jael-Contreras-CV.pdf" id="hero-download">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg>
-        Download CV
-      </a>
-      <a class="btn btn-secondary" href="mailto:contrerasjael061@gmail.com">
-        <img src="assets/email-icon.webp" alt="">
-        Email me
-      </a>
-    </div>
-
-    <ul class="hero-contact">
-      <li>
-        <img class="ico" src="assets/email-icon.webp" alt="">
-        <a href="mailto:contrerasjael061@gmail.com">contrerasjael061@gmail.com</a>
-      </li>
-      <li>
-        <img class="ico" src="assets/phone-icon.webp" alt="">
-        <a href="tel:+524491257116">+52 449 125 7116</a>
-      </li>
-      <li>
-        <img class="ico" src="assets/location-icon.webp" alt="">
-        <span>Aguascalientes, México</span>
-      </li>
-      <li>
-        <img class="ico" src="assets/linkedin.webp" alt="">
-        <a href="https://www.linkedin.com/in/jael-contreras-estrada-351111316/" target="_blank" rel="noopener">LinkedIn</a>
-      </li>
-      <li>
-        <img class="ico" src="assets/github-icon.webp" alt="">
-        <a href="https://github.com/https-Contreras" target="_blank" rel="noopener">GitHub</a>
-      </li>
-    </ul>
-  </section>
-
-  <!-- ───────────────────────── MAIN ───────────────────────── -->
-  <main class="main">
-
-    <section class="section reveal" id="about">
-      <h2 data-index="01">About</h2>
-      <p class="summary">
-        I am a <strong>Computer Systems Engineering</strong> student with a strong interest in software
-          development, systems administration, and process automation. I enjoy solving practical problems
-          through programming and continuously seek to expand my knowledge
-      </p>
-    </section>
-
-    <section class="section reveal" id="experience">
-      <h2 data-index="02">Experience</h2>
-
-      <div class="timeline">
-        <article class="entry">
-          <div class="entry-header">
-            <h3>Infrastructure Automation Intern</h3>
-            <span class="entry-date">May 2026 — Present</span>
-          </div>
-          <p class="entry-subtitle">Donaldson · Aguascalientes, México</p>
-          <p class="entry-lead">
-            Build and maintain automation for the company's enterprise virtualization and infrastructure environment using
-            Ansible Automation Platform, replacing manual, repetitive infrastructure tasks with reliable,
-            repeatable processes across VMware, Windows Server, and Active Directory. Key automations
-            delivered:
-          </p>
-
-          <div class="project-grid">
-            <article class="card">
-              <h3>VM Deployment</h3>
-              <p class="card-text">
-                Partnered with an external vendor to automate end-to-end deployment of Windows Server
-                virtual machines, cutting delivery time and ensuring every new server was configured
-                consistently and ready to use.
-              </p>
-              <div class="tags">
-                <span class="tag">Ansible</span>
-                <span class="tag">VMware</span>
-                <span class="tag">Active Directory</span>
-              </div>
-            </article>
-
-            <article class="card">
-              <h3>ESXi Patching Automation</h3>
-              <p class="card-text">
-                Automated patching of virtualization hosts, replacing a slow, error-prone manual task with
-                a reliable process that saved engineering time and reduced the risk of an unstandardized
-                environment.
-              </p>
-              <div class="tags">
-                <span class="tag">Ansible</span>
-                <span class="tag">VMware</span>
-              </div>
-            </article>
-
-            <article class="card">
-              <h3>VM Snapshot Reporting</h3>
-              <p class="card-text">
-                Automated snapshot visibility across all environments, surfacing forgotten snapshots that
-                freed 10 TB of storage and saved the company about $20,000 USD.
-              </p>
-              <div class="tags">
-                <span class="tag">Ansible</span>
-              </div>
-            </article>
-
-            <article class="card">
-              <h3>ESXi TPM Recovery Key Collection</h3>
-              <p class="card-text">
-                Automated collection of encryption recovery keys across over 170 hosts, closing a security
-                and compliance gap by keeping critical keys documented and always available.
-              </p>
-              <div class="tags">
-                <span class="tag">Ansible</span>
-                <span class="tag">PowerShell</span>
-              </div>
-            </article>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="education">
-      <h2 data-index="03">Education</h2>
-
-      <div class="timeline">
-        <article class="entry">
-          <div class="entry-header">
-            <h3>B.Sc. in Computer Systems Engineering</h3>
-            <span class="entry-date">2023 — Ongoing</span>
-          </div>
-          <p class="entry-subtitle">Universidad Autónoma de Aguascalientes</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="skills">
-      <h2 data-index="04">Skills</h2>
-
-      <div class="tags">
-        <span class="tag">Team work</span>
-        <span class="tag">Critical Thinking</span>
-        <span class="tag">Problem solving</span>
-        <span class="tag">Communication</span>
-        <span class="tag">Time management</span>
-        <span class="tag">Resilience</span>
-        <span class="tag">Adaptability</span>
-      </div>
-    </section>
-
-    <section class="section reveal" id="languages">
-      <h2 data-index="05">Languages</h2>
-
-      <div class="tags tags-lang">
-        <span class="tag">English <em>B2</em></span>
-        <span class="tag">Spanish <em>Native</em></span>
-      </div>
-    </section>
-
-    <section class="section reveal" id="technologies">
-      <h2 data-index="06">Technologies</h2>
-
-      <div class="tech-groups">
-        <div class="tech-group">
-          <p class="tech-group-label">Automation</p>
-          <div class="tags">
-            <span class="tag">Ansible</span>
-          </div>
+<main>
+  <!-- Portada -->
+  <section class="hero">
+    <div class="contenedor hero__fila">
+      <div class="hero__texto">
+        <p class="etiqueta">Proyecto Integrador · UAA · 7.º semestre 2026</p>
+        <h1>Un pequeño paso<br><span>cada día.</span></h1>
+        <p class="hero__lema">Kaizen es una app para formar hábitos que se ajusta a ti: sube la meta cuando vas bien,
+          la baja cuando cuesta, y cada regla está respaldada por evidencia científica.</p>
+        <div class="hero__botones">
+          <a class="boton" data-enlace="web" href="#">Abrir la app web</a>
+          <a class="boton boton--claro" href="#entregables">Descargar</a>
         </div>
-
-        <div class="tech-group">
-          <p class="tech-group-label">Virtualization</p>
-          <div class="tags">
-            <span class="tag">VMware (vCenter / ESXi)</span>
-            <span class="tag">Docker</span>
-            <span class="tag">VirtualBox</span>
-          </div>
-        </div>
-
-        <div class="tech-group">
-          <p class="tech-group-label">Systems &amp; Infrastructure</p>
-          <div class="tags">
-            <span class="tag">Windows Server</span>
-            <span class="tag">Active Directory</span>
-            <span class="tag">Linux</span>
-            <span class="tag">SolarWinds</span>
-          </div>
-        </div>
-
-        <div class="tech-group">
-          <p class="tech-group-label">Programming &amp; Scripting</p>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">PowerShell</span>
-            <span class="tag">Shell</span>
-            <span class="tag">C#</span>
-            <span class="tag">Java</span>
-          </div>
-        </div>
-
-        <div class="tech-group">
-          <p class="tech-group-label">Databases &amp; Web</p>
-          <div class="tags">
-            <span class="tag">MySQL</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">React</span>
-            <span class="tag">NodeJS</span>
-          </div>
-        </div>
-
-        <div class="tech-group">
-          <p class="tech-group-label">Tools &amp; Networking</p>
-          <div class="tags">
-            <span class="tag">Git &amp; GitHub</span>
-            <span class="tag">Azure DevOps</span>
-            <span class="tag">Samba/SMB</span>
-            <span class="tag">WireGuard VPN</span>
-          </div>
-        </div>
+        <ul class="hero__datos">
+          <li><b data-contar="100">100</b> hábitos recomendados</li>
+          <li><b data-contar="58">58</b> fuentes científicas</li>
+          <li><b data-contar="3">3</b> plataformas, un código</li>
+        </ul>
       </div>
-    </section>
-
-    <section class="section reveal" id="projects">
-      <h2 data-index="07">Projects</h2>
-
-      <div class="project-grid">
-        <article class="card">
-          <h3>Home Lab</h3>
-          <p class="card-text">
-            Repurposed an old PC into a Fedora home server: configured Samba (SMB) file sharing with a
-            static LAN IP and password-protected user directories, creating a centralized 1 TB NAS.
-            Deployed a WireGuard VPN with router port forwarding for secure remote access from anywhere.
-          </p>
-          <div class="tags">
-            <span class="tag">Linux</span>
-            <span class="tag">Samba</span>
-            <span class="tag">WireGuard</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <h3>Inventory Management System</h3>
-          <p class="card-text">
-            Desktop application built with Python and PyQt5 to manage product inventory. Supports full
-            CRUD operations, stock control with automatic low-stock notifications, search and filtering,
-            input validation, and automatic data export. Includes scheduled background tasks that keep
-            inventory data up to date.
-          </p>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">PyQt5</span>
-          </div>
-        </article>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="escalera">
+          <i style="--h:22%"></i><i style="--h:40%"></i><i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:94%"></i>
+        </div>
+        <figure class="hero__captura">
+          <img src="assets/capturas/escritorio/02_hoy.webp" alt="" loading="eager">
+        </figure>
       </div>
-    </section>
-
-  </main>
-
-  <!-- ───────────────────────── CONTACT CTA ───────────────────────── -->
-  <section class="cta-band">
-    <p class="cta-eyebrow">08 — Contact</p>
-    <h2 class="cta-heading">Let's connect</h2>
-    <a class="btn btn-primary" href="mailto:contrerasjael061@gmail.com">
-      <img src="assets/email-icon.webp" alt="">
-      contrerasjael061@gmail.com
-    </a>
-    <div class="cta-social">
-      <a href="https://www.linkedin.com/in/jael-contreras-estrada-351111316/" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <img src="assets/linkedin.webp" alt="">
-      </a>
-      <a href="https://github.com/https-Contreras" target="_blank" rel="noopener" aria-label="GitHub">
-        <img src="assets/github-icon.webp" alt="">
-      </a>
-      <a href="tel:+524491257116" aria-label="Phone">
-        <img src="assets/phone-icon.webp" alt="">
-      </a>
     </div>
   </section>
 
-  <footer class="footer">
-    <span>Jael Contreras</span>
-    <span class="dot" aria-hidden="true"></span>
-    <span>Aguascalientes, México</span>
-  </footer>
+  <!-- Qué es -->
+  <section class="seccion" id="proyecto">
+    <div class="contenedor">
+      <p class="etiqueta">El proyecto</p>
+      <h2>Mejora continua, con ciencia</h2>
+      <p class="intro">Casi todas las apps de hábitos se quedan en registrar y recordar. Kaizen une tres ideas que hoy
+        están en apps distintas, alrededor de una sola: mejorar un poco cada día con base en tus propios datos.</p>
+      <div class="tarjetas tres">
+        <article class="tarjeta revelar">
+          <div class="tarjeta__icono verde">▲</div>
+          <h3>Escalera Kaizen</h3>
+          <p>Tu meta sube un micro-paso cuando cumples 85 % o más en 14 días y baja cuando cuesta (menos de 50 %),
+            sin pasar de lo que recomienda la evidencia. Tú decides si aceptas.</p>
+        </article>
+        <article class="tarjeta revelar">
+          <div class="tarjeta__icono teal">◉</div>
+          <h3>Laboratorio personal</h3>
+          <p>Registra tu ánimo y tu energía (con tu consentimiento) y descubre qué hábitos acompañan tus mejores días.
+            Asociaciones, no causas.</p>
+        </article>
+        <article class="tarjeta revelar">
+          <div class="tarjeta__icono naranja">✉</div>
+          <h3>Cápsula Kaizen</h3>
+          <p>Escribe un mensaje cifrado a tu yo futuro. Solo se abre al llegar a una racha de 7, 30 o 66 días: la
+            mediana que tarda un hábito en volverse automático.</p>
+        </article>
+      </div>
+      <ul class="chips revelar">
+        <li>Protector de racha: un día fallado por semana no la rompe</li>
+        <li>10 logros</li>
+        <li>Avisos locales</li>
+        <li>Funciona sin conexión</li>
+        <li>Metas comparadas con la OMS, AASM y EFSA</li>
+        <li>Derechos ARCO desde la app</li>
+      </ul>
+    </div>
+  </section>
 
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-  <script src="script.js"></script>
+  <!-- Entregables -->
+  <section class="seccion seccion--suave" id="entregables">
+    <div class="contenedor">
+      <p class="etiqueta">Entregables</p>
+      <h2>Descarga Kaizen y el material de entrega</h2>
+      <p class="intro">La app es la misma en todas las plataformas y se conecta al mismo servidor: lo que hagas en el
+        teléfono aparece en el escritorio y en la web.</p>
+      <div class="tarjetas cuatro">
+        <article class="descarga revelar">
+          <span class="descarga__plataforma">Android</span>
+          <h3>APK para tu teléfono</h3>
+          <p>Instalación directa, sin tienda. Android 7 o superior.</p>
+          <a class="boton" data-enlace="apk" href="#">Instalar el APK</a>
+        </article>
+        <article class="descarga revelar">
+          <span class="descarga__plataforma">Windows</span>
+          <h3>App de escritorio</h3>
+          <p>Ejecutable nativo para Windows 10 y 11 (64 bits), con sus dependencias.</p>
+          <a class="boton" data-enlace="windows" href="#">Descargar para Windows</a>
+        </article>
+        <article class="descarga revelar">
+          <span class="descarga__plataforma">Linux</span>
+          <h3>App de escritorio</h3>
+          <p>Ejecutable nativo para Linux x64 (GTK 3), con sus dependencias.</p>
+          <a class="boton" data-enlace="linux" href="#">Descargar para Linux</a>
+        </article>
+        <article class="descarga revelar">
+          <span class="descarga__plataforma">Web</span>
+          <h3>Sin instalar nada</h3>
+          <p>En cualquier navegador moderno, con HTTPS.</p>
+          <a class="boton" data-enlace="web" href="#">Abrir la app web</a>
+        </article>
+      </div>
+      <p class="nota">¿iPhone? La versión de iOS necesita una Mac y una cuenta de desarrollador de Apple para
+        compilarse y firmarse; mientras tanto, usa la app web desde Safari.</p>
+
+      <div class="tarjetas tres material">
+        <a class="material__item revelar" data-enlace="reporte" href="#">
+          <span class="material__icono">PDF</span>
+          <span><b>Reporte final</b><small>Un apartado por materia y el uso de IA</small></span>
+        </a>
+        <a class="material__item revelar" data-enlace="repo" href="#">
+          <span class="material__icono">Git</span>
+          <span><b>Repositorio en GitHub</b><small>Código, pruebas, integración continua e instalación</small></span>
+        </a>
+        <a class="material__item revelar" data-enlace="adr" href="#">
+          <span class="material__icono">◆</span>
+          <span><b>Decisiones de diseño</b><small>31 decisiones con su contexto y alternativas</small></span>
+        </a>
+        <a class="material__item revelar" data-enlace="api" href="#">
+          <span class="material__icono">API</span>
+          <span><b>Documentación de la API</b><small>Esquema OpenAPI de las 45 rutas</small></span>
+        </a>
+        <a class="material__item revelar" data-enlace="bitacora" href="#">
+          <span class="material__icono">IA</span>
+          <span><b>Bitácora de IA</b><small>Qué se hizo con IA y cómo se verificó</small></span>
+        </a>
+        <a class="material__item revelar" data-enlace="infra" href="#">
+          <span class="material__icono">⚙</span>
+          <span><b>Infraestructura</b><small>Cómo está desplegado cada servicio</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuenta de evaluación -->
+  <section class="seccion" id="evaluacion">
+    <div class="contenedor">
+      <p class="etiqueta">Para los profesores</p>
+      <h2>Cuentas de prueba</h2>
+      <p class="intro">Puedes crear tu propia cuenta en segundos, o usar estas cuentas con datos de demostración. Todos
+        los datos del sistema son sintéticos.</p>
+      <div class="tarjetas dos">
+        <article class="cuenta revelar" data-cuenta="usuario">
+          <h3>Usuario</h3>
+          <p>Hábitos con historial, rachas, Escalera, Laboratorio, cápsulas y logros.</p>
+          <dl>
+            <dt>Correo</dt><dd><code data-campo="correo">—</code><button class="copiar" data-copiar="correo" aria-label="Copiar correo">Copiar</button></dd>
+            <dt>Contraseña</dt><dd><code data-campo="contrasena">—</code><button class="copiar" data-copiar="contrasena" aria-label="Copiar contraseña">Copiar</button></dd>
+          </dl>
+        </article>
+        <article class="cuenta cuenta--admin revelar" data-cuenta="admin">
+          <h3>Administrador</h3>
+          <p>Panel con usuarios enmascarados, catálogo científico y los 8 indicadores (gráficas de Matplotlib). Solo en escritorio y web.</p>
+          <dl>
+            <dt>Correo</dt><dd><code data-campo="correo">—</code><button class="copiar" data-copiar="correo" aria-label="Copiar correo">Copiar</button></dd>
+            <dt>Contraseña</dt><dd><code data-campo="contrasena">—</code><button class="copiar" data-copiar="contrasena" aria-label="Copiar contraseña">Copiar</button></dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo usarla -->
+  <section class="seccion seccion--suave" id="como-usarla">
+    <div class="contenedor">
+      <p class="etiqueta">Guía rápida</p>
+      <h2>Cómo empezar</h2>
+      <ol class="pasos">
+        <li class="revelar"><b>Instala o abre Kaizen.</b> Descarga el APK o el ejecutable de tu sistema, o abre la app web.</li>
+        <li class="revelar"><b>Crea tu cuenta.</b> En la pantalla de entrada toca <em>Crear cuenta</em>: nombre, correo,
+          país (y estado si vives en México) y una contraseña de 18 a 128 caracteres. Una frase larga funciona mejor que
+          una clave con símbolos. Al final, acepta el aviso de privacidad.</li>
+        <li class="revelar"><b>Elige tu primer hábito.</b> En <em>Hábitos → Nuevo</em> escoge uno de los 100
+          recomendados por categoría (ya trae una meta sana y su fuente) o crea uno personalizado. Define tus días, la
+          prioridad y una intención: "Después de ___".</li>
+        <li class="revelar"><b>Márcalo cada día.</b> En <em>Hoy</em> verás primero lo pendiente. Tócalo para marcarlo; si
+          te equivocas, tócalo otra vez para desmarcar. Sin conexión también funciona: se envía al volver la red.</li>
+        <li class="revelar"><b>Sube la Escalera.</b> Tras 14 días, Kaizen te propondrá un micro-paso. Acepta, mantén o
+          bájalo; en <em>Progreso</em> ves tu semana, tu mes y tu año.</li>
+        <li class="revelar"><b>Explora el resto.</b> Registra tu ánimo en el <em>Laboratorio</em>, sella una
+          <em>Cápsula</em> para tu yo futuro (en el teléfono puedes agregar una foto) y revisa tus <em>Logros</em>.</li>
+      </ol>
+
+      <h3 class="subtitulo">Instalación por plataforma</h3>
+      <div class="pestanas" role="tablist">
+        <button role="tab" aria-selected="true" data-pestana="i-android">Android</button>
+        <button role="tab" aria-selected="false" data-pestana="i-windows">Windows</button>
+        <button role="tab" aria-selected="false" data-pestana="i-linux">Linux</button>
+        <button role="tab" aria-selected="false" data-pestana="i-web">Web</button>
+      </div>
+      <div class="panel" id="i-android" role="tabpanel">
+        <ol>
+          <li>Descarga el APK desde el teléfono.</li>
+          <li>Ábrelo. Si Android lo pide, permite <em>Instalar apps desconocidas</em> para tu navegador.</li>
+          <li>Toca <em>Instalar</em> y abre Kaizen. La cámara y la galería se piden solo al agregar una foto a una cápsula.</li>
+        </ol>
+      </div>
+      <div class="panel" id="i-windows" role="tabpanel" hidden>
+        <ol>
+          <li>Descarga el .zip y descomprímelo en una carpeta.</li>
+          <li>Abre <code>kaizen.exe</code>. Si aparece SmartScreen, elige <em>Más información → Ejecutar de todas formas</em>
+            (la app no está firmada con un certificado comercial).</li>
+        </ol>
+      </div>
+      <div class="panel" id="i-linux" role="tabpanel" hidden>
+        <ol>
+          <li>Descarga el .tar.gz y descomprímelo: <code>tar xzf Kaizen-linux-x64.tar.gz</code>.</li>
+          <li>Ejecuta <code>./kaizen</code> dentro de la carpeta. Necesita GTK 3 y <code>libsecret</code> (vienen en Ubuntu, Fedora y la mayoría de los escritorios).</li>
+        </ol>
+      </div>
+      <div class="panel" id="i-web" role="tabpanel" hidden>
+        <ol>
+          <li>Abre la app web en Chrome, Edge, Firefox o Safari recientes.</li>
+          <li>Por seguridad, en la web la sesión vive solo en memoria: <b>si recargas la página o cierras la pestaña, la sesión se cierra</b> y tendrás que volver a entrar.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capturas -->
+  <section class="seccion" id="capturas">
+    <div class="contenedor">
+      <p class="etiqueta">Pruebas funcionales</p>
+      <h2>La misma app en tres plataformas</h2>
+      <p class="intro">Capturas de la app real conectada al servidor de producción: navegación, captura de datos,
+        comunicación con la API y adaptación de la interfaz a cada pantalla.</p>
+      <div class="pestanas" role="tablist">
+        <button role="tab" aria-selected="true" data-galeria="escritorio">Escritorio</button>
+        <button role="tab" aria-selected="false" data-galeria="web">Web</button>
+        <button role="tab" aria-selected="false" data-galeria="movil">Teléfono</button>
+      </div>
+      <div class="galeria" id="galeria"></div>
+    </div>
+  </section>
+
+  <!-- Tecnología -->
+  <section class="seccion seccion--marino" id="tecnologia">
+    <div class="contenedor">
+      <p class="etiqueta">Bajo el capó</p>
+      <h2>Cuatro materias, un solo sistema</h2>
+      <pre class="diagrama" aria-label="Diagrama de arquitectura">App Flutter · Android · Windows · Linux · Web
+        │  HTTPS · JWT EdDSA · JSON
+        ▼
+Nginx + API REST FastAPI ──▶ PostgreSQL 16 + Patroni + etcd
+        │                    3 nodos en Azure · réplica síncrona (CP)
+        │                    fragmentado por región
+        └──────────────────▶ MongoDB de analítica (HomeLab)
+ETL cada 3 h: pandas → seudónimo HMAC → indicadores → Matplotlib
+Todo unido por WireGuard</pre>
+      <div class="tarjetas cuatro materias">
+        <article class="materia revelar">
+          <h3>Ingeniería de Datos</h3>
+          <p>PostgreSQL 16 fragmentado por región, Patroni y etcd con failover automático (RTO de 22 a 27 s, cero
+            escrituras perdidas), seguridad por fila, pgBackRest cifrado y MongoDB para la analítica.</p>
+        </article>
+        <article class="materia revelar">
+          <h3>Programación Python</h3>
+          <p>FastAPI con arquitectura hexagonal, psycopg 3 (DB-API 2.0), pymongo, ETL con pandas, 8 gráficas con
+            Matplotlib y 413 pruebas con 84 % de cobertura.</p>
+        </article>
+        <article class="materia revelar">
+          <h3>Dispositivos Móviles</h3>
+          <p>Flutter con MVVM, Material 3 adaptativo, SQLite con cola sin conexión, cámara y galería con permisos, y
+            más de 870 pruebas.</p>
+        </article>
+        <article class="materia revelar">
+          <h3>Seguridad</h3>
+          <p>WireGuard, firewall en dos capas, TLS con CA interna, Argon2id, AES-256-GCM, firmas Ed25519, Suricata,
+            AIDE, Fail2ban, bitácoras centralizadas y escaneo con nmap.</p>
+        </article>
+      </div>
+      <div class="graficas">
+        <figure class="revelar"><img src="assets/graficas/I1.webp" alt="Gráfica I1: cumplimiento diario" loading="lazy"><figcaption>I1 · Cumplimiento diario</figcaption></figure>
+        <figure class="revelar"><img src="assets/graficas/I7.webp" alt="Gráfica I7: metas frente a la evidencia" loading="lazy"><figcaption>I7 · Metas frente a la evidencia</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section class="seccion" id="equipo">
+    <div class="contenedor">
+      <p class="etiqueta">Equipo</p>
+      <h2>Quiénes lo hicimos</h2>
+      <div class="tarjetas tres">
+        <article class="persona revelar"><span class="persona__inicial">J</span><h3>Jael Dantez Contreras Estrada</h3><p>Infraestructura, base de datos distribuida, analítica y coordinación</p></article>
+        <article class="persona revelar"><span class="persona__inicial">J</span><h3>Jesús Ángel Vázquez Sánchez</h3><p>API REST en Python y seguridad de la aplicación</p></article>
+        <article class="persona revelar"><span class="persona__inicial">S</span><h3>Samuel Ignacio Rizo González</h3><p>Aplicación Flutter</p></article>
+      </div>
+      <p class="nota">Ingeniería en Sistemas Computacionales · Universidad Autónoma de Aguascalientes · Ingeniería de Datos I,
+        Programación Python, Programación de Dispositivos Móviles y Seguridad en Sistemas de Cómputo I.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__fila">
+    <span><img src="assets/logo_kaizen.png" alt="" width="24" height="24"> Kaizen · 2026</span>
+    <span>Proyecto académico con datos sintéticos.</span>
+  </div>
+</footer>
+
+<div class="visor" id="visor" hidden>
+  <button class="visor__cerrar" aria-label="Cerrar">✕</button>
+  <img alt="">
+  <p class="visor__texto"></p>
+</div>
 </body>
 </html>

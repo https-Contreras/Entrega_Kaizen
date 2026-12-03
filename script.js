@@ -9,7 +9,7 @@ const CONFIG = {
   enlaces: {
     web: "https://proyecto-kaizen.northcentralus.cloudapp.azure.com/",
     apk: `${DESCARGA}/Kaizen-android.apk`,
-    windows: null, // `${DESCARGA}/Kaizen-windows-x64.zip`
+    windows: `${DESCARGA}/Kaizen-windows-x64.zip`,
     linux: `${DESCARGA}/Kaizen-linux-x64.tar.gz`,
     reporte: "descargas/Reporte_Final_Kaizen.pdf",
     repo: REPO,

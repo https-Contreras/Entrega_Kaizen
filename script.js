@@ -75,11 +75,12 @@ function aplicarEnlaces() {
     if (url) {
       el.href = url;
       const externo = /^https?:/.test(url) && !url.startsWith(location.origin);
-      if (externo) {
+      // Los PDF (reporte, bitácora) se abren en una pestaña nueva con el visor del navegador, no se descargan
+      if (externo || /\.pdf$/.test(url)) {
         el.target = "_blank";
         el.rel = "noopener";
       }
-      if (/\.(pdf|apk|zip|tar\.gz)$/.test(url)) el.setAttribute("download", "");
+      if (/\.(apk|zip|tar\.gz)$/.test(url)) el.setAttribute("download", "");
     } else {
       el.classList.add("no-disponible");
       el.removeAttribute("href");
